@@ -24,9 +24,6 @@ Repository ini berisi source code dan screenshot hasil praktikum Pemrograman Web
 | 06 | Java Scrip        | [Folder](./modul-06/) |
 | 07 | Proses            | [Folder](./modul-07/) |
 | 08 | Membuat database  | [Folder](./modul-08/) |
-|    | dan menampilkannya|                       |
-|    | dalam halaman     |                       |
-
 
 ## Cara Menjalankan Aplikasi
 
