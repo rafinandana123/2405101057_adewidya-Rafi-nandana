@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f2f2;
+    color: #351719;
+    padding-bottom: 40px;
+}
+
+.judul {
+    padding: 45px 20px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(135deg, #260407, #790b19, #b5122b);
+    border-bottom: 5px solid #e32636;
+}
+
+.judul h1 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.judul h2 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.judul p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.container h3 {
+    font-size: 21px;
+    margin-bottom: 20px;
+    color: #650b18;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(75, 0, 12, 0.12);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.table th {
+    background: #650b18;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.table th,
+.table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #eee0e2;
+    font-size: 13px;
+}
+
+.table tr:nth-child(even) {
+    background: #faf1f2;
+}
+
+.table tr:hover {
+    background: #f5dfe2;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.judul.service {
+    background: linear-gradient(135deg, #171011, #500610, #950c20);
+    border-bottom: 5px solid #ff303f;
+}
+
+.judul.service h1 {
+    color: #ff5966;
+}
+
+.judul.service + .container .table th {
+    background: #3b080e;
+}
+
+.judul.service + .container .table tr:hover {
+    background: #f8dadd;
+}
+
+.judul.klinik {
+    background: linear-gradient(135deg, #430610, #8e1026, #c51b37);
+    border-bottom: 5px solid #ff7180;
+}
+
+.judul.klinik h1 {
+    color: #ffe0e4;
+}
+
+.judul.klinik + .container .table th {
+    background: #790d20;
+}
+
+.judul.klinik + .container .table tr:hover {
+    background: #f8dfe3;
+}
+
+@media (max-width: 600px) {
+    .judul h1 {
+        font-size: 23px;
+    }
+
+    .judul h2 {
+        font-size: 15px;
+    }
+
+    .container {
+        margin-top: 25px;
+    }
+}
