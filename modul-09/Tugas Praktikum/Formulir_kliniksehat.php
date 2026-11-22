@@ -47,8 +47,8 @@
                 <td><?= htmlspecialchars($data['alamat']); ?></td>
                 <td><?= htmlspecialchars($data['keluhan']); ?></td>
                 <td>
-                    <a href="edit-klinik.php?id=<?= $data['id']; ?>">Edit</a>
-                    <a href="hapus-klinik.php?id=<?= $data['id']; ?>" onclick="return confirm('Yakin ingin menghapus data pasien ini?')">Hapus</a>
+                    <a href="edit-klinik.php?id=<?= $data['id']; ?>" class="btn-edit">Edit</a>
+                    <a href="hapus-klinik.php?id=<?= $data['id']; ?>" class="btn-hapus" onclick="return confirm('Yakin ingin menghapus data pasien ini?')">Hapus</a>
                 </td>
             </tr>
             <?php } ?>

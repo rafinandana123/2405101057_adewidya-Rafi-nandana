@@ -49,8 +49,8 @@
                 <td><?= htmlspecialchars($data['keluhan']); ?></td>
                 <td><?= htmlspecialchars($data['tanggal_servis']); ?></td>
                 <td>
-                    <a href="edit-service.php?id=<?= $data['id']; ?>">Edit</a>
-                    <a href="hapus-service.php?id=<?= $data['id']; ?>" onclick="return confirm('Yakin ingin menghapus data servis ini?')">Hapus</a>
+                    <a href="edit-service.php?id=<?= $data['id']; ?>" class="btn-edit">Edit</a>
+                    <a href="hapus-service.php?id=<?= $data['id']; ?>" class="btn-hapus" onclick="return confirm('Yakin ingin menghapus data servis ini?')">Hapus</a>
                 </td>
             </tr>
             <?php } ?>
