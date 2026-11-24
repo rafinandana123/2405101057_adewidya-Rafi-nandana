@@ -22,8 +22,9 @@ Repository ini berisi source code dan screenshot hasil praktikum Pemrograman Web
 | 04 | CSS               | [Folder](./modul-04/) |
 | 05 | CSS Layouting     | [Folder](./modul-05/) |
 | 06 | Java Scrip        | [Folder](./modul-06/) |
-| 07 | Proses            | [Folder](./modul-07/) |
+| 07 | Skip              | [Folder](./modul-07/) |
 | 08 | Membuat database  | [Folder](./modul-08/) |
+| 09 | Update dan Delete | [Folder](./modul-09/) |
 
 ## Cara Menjalankan Aplikasi
 
