@@ -24,7 +24,7 @@ Repository ini berisi source code dan screenshot hasil praktikum Pemrograman Web
 | 06 | Java Scrip        | [Folder](./modul-06/) |
 | 07 | Skip              | [Folder](./modul-07/) |
 | 08 | Membuat database  | [Folder](./modul-08/) |
-| 09 | Update dan Delete | [Folder](./modul-09/) |
+| 09 | Input Update dan Delete | [Folder](./modul-09_dan_10/) |
 
 ## Cara Menjalankan Aplikasi
 
